@@ -1,0 +1,162 @@
+.restaurant-card {
+  width: 100%;
+  min-width: 0;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #eeeeee;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.restaurant-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 28px rgba(25, 37, 29, 0.13);
+}
+
+/* Image */
+
+.restaurant-image {
+  width: 100%;
+  height: 220px;
+  position: relative;
+  overflow: hidden;
+}
+
+.restaurant-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.restaurant-card:hover .restaurant-image img {
+  transform: scale(1.07);
+}
+
+/* Offer Badge */
+
+.offer {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: #ff8c42;
+  color: #ffffff;
+  padding: 7px 13px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 700;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Details */
+
+.restaurant-details {
+  padding: 19px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.restaurant-details h2 {
+  font-size: 19px;
+  font-weight: 700;
+  color: #19251d;
+  margin-bottom: 9px;
+}
+
+.cuisines {
+  font-size: 13px;
+  color: #888;
+  line-height: 1.6;
+  margin-bottom: 16px;
+  min-height: 21px;
+}
+
+/* Rating and Delivery */
+
+.restaurant-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.rating {
+  background: #eaf6ed;
+  color: #218838;
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.delivery-time {
+  color: #666;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* Price */
+
+.restaurant-bottom {
+  margin-top: 14px;
+}
+
+.price {
+  font-size: 17px;
+  font-weight: 700;
+  color: #19251d;
+}
+
+.price span {
+  font-size: 12px;
+  font-weight: 400;
+  color: #888;
+}
+
+/* Location */
+
+.location {
+  color: #888;
+  font-size: 13px;
+  margin-top: 12px;
+  margin-bottom: 17px;
+}
+
+/* View Restaurant Button */
+
+.view-menu {
+  width: 100%;
+  margin-top: auto;
+  padding: 12px;
+  border: none;
+  border-radius: 7px;
+  background: #19251d;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.view-menu:hover {
+  background: #ff8c42;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .restaurant-image {
+    height: 210px;
+  }
+
+  .restaurant-details {
+    padding: 16px;
+  }
+}

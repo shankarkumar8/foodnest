@@ -1,0 +1,135 @@
+
+.hero {
+  min-height: 550px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 8%;
+  background: #fff8ed;
+  gap: 40px;
+}
+
+/* Left Content */
+.hero-content {
+  flex: 1;
+  max-width: 550px;
+}
+
+.hero-tag {
+  color: #f28c16;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.hero-content h1 {
+  font-size: 55px;
+  line-height: 1.2;
+  color: #21140e;
+  margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+  color: #f28c16;
+  display: block;
+}
+
+.hero-description {
+  color: #666;
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.order-btn,
+.explore-btn {
+  padding: 14px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.order-btn {
+  background: #f28c16;
+  color: white;
+  border: none;
+}
+
+.order-btn:hover {
+  background: #21140e;
+}
+
+.explore-btn {
+  background: transparent;
+  border: 2px solid #f28c16;
+  color: #21140e;
+}
+
+.explore-btn:hover {
+  background: #f28c16;
+  color: white;
+}
+
+/* Right Image */
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 480px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 50% 50% 45% 45%;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 45px 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-image img {
+    height: 300px;
+  }
+}
+.hero-image img {
+  width: 100%;
+  max-width: 480px;
+  height: 400px;
+  object-fit: cover;
+
+  border: 6px solid #f28c16;
+  border-radius: 30px;
+
+  padding: 8px;
+  background: #fff3df;
+
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+
+.hero-image img:hover {
+  transform: scale(1.03);
+  border-color: #21140e;
+}

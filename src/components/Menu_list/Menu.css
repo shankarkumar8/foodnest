@@ -1,0 +1,111 @@
+
+/* ===== MENU CONTAINER ===== */
+
+.menu-container {
+  width: 100%;
+  padding: 50px 6%;
+  background: #fff8ed;
+}
+
+.menu-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.menu-heading h2 {
+  font-size: 36px;
+  color: #21140e;
+  font-weight: 700;
+}
+
+.menu-heading p {
+  color: #777;
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+/* ===== MENU LIST ===== */
+
+.menu-list {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  justify-items: center;
+}
+
+/* ===== MENU ITEM CARD ===== */
+
+.menu-item {
+  width: 100%;
+  max-width: 280px;
+  background: #fff;
+  border: 2px solid #f28c16;
+  border-radius: 15px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.menu-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+/* ===== MENU IMAGE ===== */
+
+.menu-image {
+  width: 100%;
+  height: 190px;
+  overflow: hidden;
+}
+
+.menu-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: 0.4s ease;
+}
+
+.menu-item:hover img {
+  transform: scale(1.06);
+}
+
+/* ===== MENU NAME ===== */
+
+.menu-item h2 {
+  color: #21140e;
+  font-size: 20px;
+  font-weight: 600;
+  padding: 18px 10px;
+  margin: 0;
+  text-transform: capitalize;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+@media (max-width: 1000px) {
+  .menu-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .menu-list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .menu-heading h2 {
+    font-size: 27px;
+  }
+}
+
+@media (max-width: 450px) {
+  .menu-list {
+    grid-template-columns: 1fr;
+  }
+}
